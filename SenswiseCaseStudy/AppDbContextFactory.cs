@@ -7,13 +7,13 @@ namespace SenswiseCaseStudy
     {
         public AppDbContext CreateDbContext(string[] args)
         {
-            // appsettings.json'dan configuration oluştur
+
             var configuration = new ConfigurationBuilder()
                 .SetBasePath(Directory.GetCurrentDirectory()) // projenin kökü
                 .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
                 .Build();
 
-            // Connection string al
+
             var connectionString = configuration.GetConnectionString("DefaultConnection");
 
             if (string.IsNullOrEmpty(connectionString))
