@@ -1,0 +1,6 @@
+@SenswiseCaseStudy_HostAddress = http://localhost:5281
+
+GET {{SenswiseCaseStudy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
